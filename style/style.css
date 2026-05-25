@@ -1,0 +1,29 @@
+.progress-bar{
+    width: 0%
+}
+
+body{
+    background: #2A7B9B;
+background: linear-gradient(90deg, rgba(42, 123, 155, 1) 0%, rgba(87, 199, 133, 1) 50%, rgba(237, 221, 83, 1) 100%);
+}
+
+#showResult{
+background: rgba(255, 255, 255, 0.13);
+border-radius: 16px;
+box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+backdrop-filter: blur(5px);
+-webkit-backdrop-filter: blur(5px);
+border: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.no-hover{
+
+background: none !important;
+box-shadow: none !important;
+color: #0d6efd !important ;
+cursor: not-allowed !important;
+}
+
+.button.active{
+    color: #fff !important;
+}

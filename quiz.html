@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- FontAwseom -->
+    <link rel="stylesheet" href="style/all.min.css">
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="style/bootstrap.min.css">
+    <!-- Css -->
+    <link rel="stylesheet" href="style/style.css">
+    <title>Quiz-App</title>
+</head>
+
+<body>
+    <div class="container ">
+        <i class="fa-solid fa-arrow-left mt-4" id="back" style="cursor: pointer;"></i>
+        <h1 class=" pt-4 text-center">Quiz-App</h1>
+        <div class="progress w-75 mx-auto mt-4" role="progressbar" aria-label="Basic example" aria-valuenow="75"
+            aria-valuemin="0" aria-valuemax="100">
+            <div class="progress-bar" id="progress-bar"></div>
+        </div>
+        <div class="number text-center mt-4 " id="number">
+            <span>#1</span>
+        </div>
+        <div class=" position-relative w-75 mx-auto" id="time">
+        </div>
+        <div class="lead text-center pt-3" id="question">
+            <p>Hello</p>
+        </div>
+        <section class="text-center" id="answerButton">           
+
+        </section>
+
+        <div class="row text-center mt-4 g-2">
+            <div class="col-6 col-md-6">
+                <button class="btn btn-outline-primary" id="prev">Prev</button>
+            </div>
+           
+            <div class="col-6 col-md-6">
+                 <button class="btn btn-outline-primary" id="next">Next</button>
+            </div>
+        </div>
+
+    </div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <!-- Pure js -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
